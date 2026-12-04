@@ -4,7 +4,7 @@
   <parent>
     <groupId>nu.ndw.nls</groupId>
     <artifactId>routing-map-matcher-parent</artifactId>
-    <version>24.0.15</version>
+    <version>24.0.16-SNAPSHOT</version>
   </parent>
   <modelVersion>4.0.0</modelVersion>
   <artifactId>routing-map-matcher-library</artifactId>
@@ -25,10 +25,6 @@
       <artifactId>graphhopper-core</artifactId>
     </dependency>
     <dependency>
-      <groupId>org.codehaus.janino</groupId>
-      <artifactId>janino</artifactId>
-    </dependency>
-    <dependency>
       <groupId>com.graphhopper</groupId>
       <artifactId>graphhopper-map-matching</artifactId>
     </dependency>
@@ -45,14 +41,6 @@
       <groupId>org.projectlombok</groupId>
       <artifactId>lombok</artifactId>
       <scope>provided</scope>
-    </dependency>
-    <dependency>
-      <groupId>org.wololo</groupId>
-      <artifactId>jts2geojson</artifactId>
-    </dependency>
-    <dependency>
-      <groupId>com.esotericsoftware.kryo</groupId>
-      <artifactId>kryo5</artifactId>
     </dependency>
     <dependency>
       <groupId>jakarta.persistence</groupId>
