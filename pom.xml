@@ -28,8 +28,8 @@
   </modules>
   <properties>
     <java.version>25</java.version>
-    <nls-springboot.test.version>10.0.30</nls-springboot.test.version>
-    <nls-geometry.version>7.0.7</nls-geometry.version>
+    <nls-springboot.test.version>10.0.31</nls-springboot.test.version>
+    <nls-geometry.version>7.0.8</nls-geometry.version>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <maven.javadoc.failOnError>false</maven.javadoc.failOnError>
     <graphhopper.version>11.0</graphhopper.version>
@@ -40,7 +40,7 @@
       Jackson-datatype-jts library, which causes conflicts. See the following upstream issues for more information:
       * https://osgeo-org.atlassian.net/browse/GEOT-7954 (GeoTools issue)
       * https://github.com/graphhopper/jackson-datatype-jts/pull/6 (GraphHopper issue) -->
-    <geotools-35.version>35.2</geotools-35.version>
+    <geotools-35.version>35.3</geotools-35.version>
     <geotools-34.version>34.5</geotools-34.version>
     <commons-io.version>2.22.0</commons-io.version>
     <sonar-maven-plugin.version>3.9.1.2184</sonar-maven-plugin.version>
