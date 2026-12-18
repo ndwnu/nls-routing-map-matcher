@@ -7,7 +7,7 @@
   <parent>
     <groupId>org.springframework.boot</groupId>
     <artifactId>spring-boot-starter-parent</artifactId>
-    <version>4.2.0</version>
+    <version>4.2.1</version>
     <relativePath/>
   </parent>
 
@@ -28,8 +28,8 @@
   </modules>
   <properties>
     <java.version>25</java.version>
-    <nls-springboot.test.version>10.0.32</nls-springboot.test.version>
-    <nls-geometry.version>7.0.8</nls-geometry.version>
+    <nls-springboot.test.version>10.0.33</nls-springboot.test.version>
+    <nls-geometry.version>7.0.9</nls-geometry.version>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <maven.javadoc.failOnError>false</maven.javadoc.failOnError>
     <graphhopper.version>11.0</graphhopper.version>
